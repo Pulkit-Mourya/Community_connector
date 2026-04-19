@@ -1,6 +1,9 @@
 # Volunteer Connect
 
-![Volunteer Connect Logo](/Images/logo.png)
+<p align="center">
+  <img src="/Images/logo.png" width="120"><br>
+  <b>Volunteer Connect</b>
+</p>
 
 ## 🌟 Overview
 
@@ -83,12 +86,7 @@ npm run build
 - **Maps**: Leaflet/OpenStreetMap
 - **Hosting**: AWS/Vercel/Netlify
 
-## 📊 Project Statistics
 
-- **1000+** Active Volunteers
-- **500+** NGO Partners
-- **2000+** Opportunities
-- **100+** Cities Covered
 
 ## 🤝 Contributing
 
