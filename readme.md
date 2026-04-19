@@ -1,6 +1,6 @@
 # Volunteer Connect
 
-![Volunteer Connect Logo](/images/logo.png)
+![Volunteer Connect Logo](/Images/logo.png)
 
 ## 🌟 Overview
 
@@ -109,12 +109,7 @@ We welcome contributions from the community!
 - Open-source community
 - [List any libraries or resources you used]
 
----
-Vansh Angaria - [@Vansh-Angaria](https://github.com/VanshAngaria/ai-mock-interviewer)
 
-Gaurav Singh  - [@Gaurav-Singh](https://github.com/gaurav4288/gaurav4288?tab=readme-ov-file)
-
-Krishnamurthi - [@krishnamurthi-ramesh](https://github.com/krishnamurthi-ramesh)
 
 
 
